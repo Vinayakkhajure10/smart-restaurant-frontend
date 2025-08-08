@@ -1,0 +1,7 @@
+cd fronted/
+git init
+git remote add origin
+https://github.com/Vinayakkhajure10/smart-restaurant-frontend.git
+git add.
+git commit -m "Initial frontend commit"
+git push -u origin master
