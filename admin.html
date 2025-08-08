@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+</head>
+<body>
+  <h2>🛠️ Admin Panel</h2>
+  {% for order in orders %}
+    <form method="POST" action="/update_status">
+      <strong>{{ order.name }}</strong> (Table {{ order.table }}) - ₹{{ order.total }}<br>
+      Items: {{ order.items }}<br>
+      Status:
+      <select name="status">
+        <option {% if order.status == "Preparing" %}selected{% endif %}>Preparing</option>
+        <option {% if order.status == "Ready" %}selected{% endif %}>Ready</option>
+        <option {% if order.status == "Served" %}selected{% endif %}>Served</option>
+      </select>
+      <input type="hidden" name="table" value="{{ order.table }}">
+      <button type="submit">Update</button>
+    </form><br>
+  {% endfor %}
+</body>
+</html>
