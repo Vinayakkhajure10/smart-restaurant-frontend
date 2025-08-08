@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Restaurant Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🍴 Smart Restaurant Menu</h1>
+</header>
+
+<!-- Maharashtrian -->
+<h2>Maharashtrian</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Puran Poli - ₹60</div><button onclick="addToCart('Puran Poli',60)">Add</button></div>
+  <div class="dish"><div class="dish-title">Misal Pav - ₹50</div><button onclick="addToCart('Misal Pav',50)">Add</button></div>
+  <div class="dish"><div class="dish-title">Vada Pav - ₹30</div><button onclick="addToCart('Vada Pav',30)">Add</button></div>
+  <div class="dish"><div class="dish-title">Poha - ₹40</div><button onclick="addToCart('Poha',40)">Add</button></div>
+</div>
+
+<!-- South Indian -->
+<h2>South Indian</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Dosa - ₹70</div><button onclick="addToCart('Dosa',70)">Add</button></div>
+  <div class="dish"><div class="dish-title">Idli Sambar - ₹50</div><button onclick="addToCart('Idli Sambar',50)">Add</button></div>
+  <div class="dish"><div class="dish-title">Uttapam - ₹60</div><button onclick="addToCart('Uttapam',60)">Add</button></div>
+  <div class="dish"><div class="dish-title">Medu Vada - ₹45</div><button onclick="addToCart('Medu Vada',45)">Add</button></div>
+</div>
+
+<!-- Desserts -->
+<h2>Desserts</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Gulab Jamun - ₹40</div><button onclick="addToCart('Gulab Jamun',40)">Add</button></div>
+  <div class="dish"><div class="dish-title">Rasgulla - ₹45</div><button onclick="addToCart('Rasgulla',45)">Add</button></div>
+  <div class="dish"><div class="dish-title">Kheer - ₹50</div><button onclick="addToCart('Kheer',50)">Add</button></div>
+  <div class="dish"><div class="dish-title">Jalebi - ₹40</div><button onclick="addToCart('Jalebi',40)">Add</button></div>
+</div>
+
+<!-- Rajasthani -->
+<h2>Rajasthani</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Dal Baati Churma - ₹100</div><button onclick="addToCart('Dal Baati Churma',100)">Add</button></div>
+  <div class="dish"><div class="dish-title">Gatte ki Sabzi - ₹80</div><button onclick="addToCart('Gatte ki Sabzi',80)">Add</button></div>
+  <div class="dish"><div class="dish-title">Ker Sangri - ₹90</div><button onclick="addToCart('Ker Sangri',90)">Add</button></div>
+  <div class="dish"><div class="dish-title">Laal Maas - ₹150</div><button onclick="addToCart('Laal Maas',150)">Add</button></div>
+</div>
+
+<!-- Bengali -->
+<h2>Bengali</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Shorshe Ilish - ₹160</div><button onclick="addToCart('Shorshe Ilish',160)">Add</button></div>
+  <div class="dish"><div class="dish-title">Chingri Malai Curry - ₹150</div><button onclick="addToCart('Chingri Malai Curry',150)">Add</button></div>
+  <div class="dish"><div class="dish-title">Aloo Posto - ₹70</div><button onclick="addToCart('Aloo Posto',70)">Add</button></div>
+  <div class="dish"><div class="dish-title">Luchi & Cholar Dal - ₹80</div><button onclick="addToCart('Luchi & Cholar Dal',80)">Add</button></div>
+</div>
+
+<!-- Gujarati -->
+<h2>Gujarati</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Dhokla - ₹40</div><button onclick="addToCart('Dhokla',40)">Add</button></div>
+  <div class="dish"><div class="dish-title">Undhiyu - ₹90</div><button onclick="addToCart('Undhiyu',90)">Add</button></div>
+  <div class="dish"><div class="dish-title">Khandvi - ₹45</div><button onclick="addToCart('Khandvi',45)">Add</button></div>
+  <div class="dish"><div class="dish-title">Thepla - ₹50</div><button onclick="addToCart('Thepla',50)">Add</button></div>
+</div>
+
+<!-- Non-Vegetarian -->
+<h2>Non-Vegetarian</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Butter Chicken - ₹260</div><button onclick="addToCart('Butter Chicken',260)">Add</button></div>
+  <div class="dish"><div class="dish-title">Chicken Biryani - ₹340</div><button onclick="addToCart('Chicken Biryani',340)">Add</button></div>
+  <div class="dish"><div class="dish-title">Mutton Rogan Josh - ₹480</div><button onclick="addToCart('Mutton Rogan Josh',480)">Add</button></div>
+  <div class="dish"><div class="dish-title">Fish Fry - ₹420</div><button onclick="addToCart('Fish Fry',420)">Add</button></div>
+</div>
+
+<!-- Vegetarian -->
+<h2>Vegetarian</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Paneer Butter Masala - ₹120</div><button onclick="addToCart('Paneer Butter Masala',120)">Add</button></div>
+  <div class="dish"><div class="dish-title">Chole Bhature - ₹90</div><button onclick="addToCart('Chole Bhature',90)">Add</button></div>
+  <div class="dish"><div class="dish-title">Rajma Chawal - ₹80</div><button onclick="addToCart('Rajma Chawal',80)">Add</button></div>
+  <div class="dish"><div class="dish-title">Veg Biryani - ₹100</div><button onclick="addToCart('Veg Biryani',100)">Add</button></div>
+</div>
+
+<!-- Punjabi -->
+<h2>Punjabi</h2>
+<div class="section">
+  <div class="dish"><div class="dish-title">Amritsari Kulcha - ₹80</div><button onclick="addToCart('Amritsari Kulcha',80)">Add</button></div>
+  <div class="dish"><div class="dish-title">Sarson Da Saag - ₹90</div><button onclick="addToCart('Sarson Da Saag',90)">Add</button></div>
+  <div class="dish"><div class="dish-title">Makki Di Roti - ₹40</div><button onclick="addToCart('Makki Di Roti',40)">Add</button></div>
+  <div class="dish"><div class="dish-title">Lassi - ₹35</div><button onclick="addToCart('Lassi',35)">Add</button></div>
+</div>
+
+<!-- Cart -->
+<div class="cart" id="cart">
+  🛒 Cart: <span id="cart-items">0</span> items | Total: ₹<span id="cart-total">0</span><br><br>
+  <button onclick="placeOrder()">✅ Place Order</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
